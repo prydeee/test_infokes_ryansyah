@@ -1,0 +1,10 @@
+{
+  "name": "explorer-app",
+  "scripts": {
+    "dev:backend": "cd apps/backend && bun run dev",
+    "dev:frontend": "cd apps/frontend && bun run dev",
+    "test:backend": "cd apps/backend && bun test",
+    "test:frontend": "cd apps/frontend && bun test"
+  },
+  "workspaces": ["apps/*"]
+}
