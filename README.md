@@ -22,7 +22,7 @@ cd explorer-app
 
 ### Setting up Backend
 
-**Path:** `explorer-app/backend`
+**Path:** `explorer-app/apps/backend`
 
 ```bash
 cd backend
@@ -77,7 +77,7 @@ Backend will run on `http://localhost:3000` ✅
 
 ### Setting up Frontend
 
-**Path:** `explorer-app/frontend`
+**Path:** `explorer-app/apps/frontend`
 
 Open new terminal:
 
